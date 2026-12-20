@@ -1,4 +1,4 @@
-<a href=""><img src="./assets/summary_preview.png" alt="preview image" width="150"/></a>
+<a href=""><img src="./assets/summary_preview.png" alt="preview image" width="200"/></a>
 
 ## OBS Studio Recording Indicator
 [![OBS Forum](https://img.shields.io/badge/obs_studio-forum-blue?style=for-the-badge&logo=OBS%20Studio)](https://obsproject.com/forum/resources/recording-indicator.2716) [![GitHub Issues](https://img.shields.io/github/issues/channel101/obs_recording_indicator?style=for-the-badge)](https://github.com/channel101/obs_recording_indicator/issues) [![GitHub Pull Requests](https://img.shields.io/github/issues-pr/channel101/obs_recording_indicator?style=for-the-badge)](https://github.com/channel101/obs_recording_indicator/pulls)
